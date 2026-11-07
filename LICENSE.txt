@@ -1,0 +1,86 @@
+Trade and Climate Policy Interactions: The Case of an EU-India FTA and a
+Carbon Border Adjustment Mechanism -- replication package
+
+Copyright (c) 2026 Gero Dasbach
+
+This replication package is released under two licences: the code under the
+BSD 3-Clause License (section 1), the text, tables and figures under
+Creative Commons Attribution 4.0 (section 2). Data from other providers stay
+under the terms of those providers (section 3).
+
+===============================================================================
+1. CODE: Modified BSD (BSD 3-Clause) License
+===============================================================================
+
+Applies to all programs in this package, specifically everything under
+code/ and matlab/, and to the project configuration files. This licence does
+not extend to the code of Costinot and Rodriguez-Clare (2014), from which the
+two functions in matlab/helpers/ are adapted.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from this
+   software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE
+LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+===============================================================================
+2. TEXT, TABLES, FIGURES AND DOCUMENTATION:
+   Creative Commons Attribution 4.0 International (CC BY 4.0)
+===============================================================================
+
+Applies to the documentation and to the generated results of the analysis,
+specifically everything under output/, together with README.md.
+
+You are free to share and adapt this material for any purpose, including
+commercially, provided you give appropriate credit, link to the license and
+indicate whether changes were made.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/
+
+Attribution should cite the paper:
+
+  Dasbach, G. (2026). Trade and Climate Policy Interactions: The Case of an
+  EU-India FTA and a Carbon Border Adjustment Mechanism. International
+  Economics.
+
+===============================================================================
+3. THIRD-PARTY DATA: UNDER THE TERMS OF THEIR PROVIDERS
+===============================================================================
+
+The files under input/ that come from third-party providers remain subject
+to the terms of their original sources: the OECD (ICIO and TECO2 databases,
+BTDIxE conversion key), UNCTAD, the World Bank and the WTO (TRAINS tariff
+data, obtained via WITS), the World Bank (Carbon Pricing Dashboard), the
+European Union (tables transcribed from the Official Journal), CEPII (BACI
+trade data, published under Etalab 2.0), and the published estimates of
+Caliendo and Parro (2015). Neither the BSD nor the CC BY license above
+extends to these files or alters those terms. They are redistributed for
+the purpose of replication, and attribution is required in every case. The
+README states the terms of each provider under each data source, in the
+section Data Availability. Users redistributing
+any part of input/ are responsible for complying with the terms of the
+original provider.
+
+Three files under input/ were made for this project and fall under section
+2: the sector conversion scheme, the concordance of the trade elasticities
+and the compilation of carbon values.

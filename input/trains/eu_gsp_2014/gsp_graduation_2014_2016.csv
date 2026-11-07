@@ -1,0 +1,45 @@
+country,iso3,gsp_section,description
+China,CHN,S-1a,Live animals and animal products excluding fish
+China,CHN,S-1b,"Fish, crustaceans, molluscs and other aquatic invertebrates"
+China,CHN,S-2b,"Vegetables, fruit and nuts"
+China,CHN,S-2c,"Coffee, tea, mate and spices"
+China,CHN,S-2d,"Cereals, flour, seeds and resins"
+China,CHN,S-4b,"Prepared foodstuffs (excl. meat and fish), beverages, spirits and vinegar"
+China,CHN,S-6a,Inorganic and organic chemicals
+China,CHN,S-6b,"Chemicals, other than organic and inorganic chemicals"
+China,CHN,S-7a,Plastics
+China,CHN,S-7b,Rubber
+China,CHN,S-8a,Raw hides and skins and leather
+China,CHN,S-8b,Articles of leather and furskins
+China,CHN,S-9a,Wood and wood charcoal
+China,CHN,S-9b,Cork manufactures of straw and other plaiting materials
+China,CHN,S-11a,Textiles
+China,CHN,S-11b,Articles of apparel and clothing accessories
+China,CHN,S-12a,Footwear
+China,CHN,S-12b,"Headgear, umbrellas, sun umbrellas, sticks, whips and prepared feathers and down"
+China,CHN,S-13,"Articles of stone, ceramic products and glass"
+China,CHN,S-14,Pearls and precious metals
+China,CHN,S-15a,Ferro-alloys and articles of iron and steel
+China,CHN,S-15b,"Base metals (excl. iron and steel), articles of base metals (excl. articles of iron and steel)"
+China,CHN,S-16,Machinery and equipment
+China,CHN,S-17a,Railway and tramway vehicles and products
+China,CHN,S-17b,"Motor vehicles, bicycles, aircraft and spacecraft, ships and boats"
+China,CHN,S-18,"Optical instruments, clocks and watches, musical instruments"
+China,CHN,S-20,Miscellaneous
+Costa Rica,CRI,S-2b,"Vegetables, fruit and nuts"
+Ecuador,ECU,S-2a,Live plants and floricultural products
+Ecuador,ECU,S-4a,Preparations of meat and fish
+India,IND,S-5,Mineral products
+India,IND,S-6a,Inorganic and organic chemicals
+India,IND,S-6b,"Chemicals, other than organic and inorganic chemicals"
+India,IND,S-8a,Raw hides and skins and leather
+India,IND,S-11a,Textiles
+India,IND,S-17b,"Motor vehicles, bicycles, aircraft and spacecraft, ships and boats"
+Indonesia,IDN,S-1a,Live animals and animal products excluding fish
+Indonesia,IDN,S-3,"Animal or vegetable oils, fats and waxes"
+Indonesia,IDN,S-6b,"Chemicals, other than organic and inorganic chemicals"
+Nigeria,NGA,S-8a,Raw hides and skins and leather
+Ukraine,UKR,S-17a,Railway and tramway vehicles and products
+Thailand,THA,S-4a,Preparations of meat and fish
+Thailand,THA,S-4b,"Prepared foodstuffs (excl. meat and fish), beverages, spirits and vinegar"
+Thailand,THA,S-14,Pearls and precious metals

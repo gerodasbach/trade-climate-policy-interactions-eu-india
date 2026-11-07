@@ -1,0 +1,22 @@
+cp2015_sector,theta_full,se_full,n_full,theta_99,se_99,n_99,theta_975,se_975,n_975,used_directly,notes
+Agriculture,8.11,1.86,496,9.11,2.01,430,16.88,2.36,364,Y,Primary sector
+Mining,15.72,2.76,296,13.53,3.67,178,17.39,4.06,152,Y,Primary sector
+Food,2.55,0.61,495,2.62,0.61,429,2.46,0.70,352,Y,
+Textile,5.56,1.14,437,8.10,1.28,314,1.74,1.73,186,Y,
+Wood,10.83,2.53,315,11.50,2.87,191,11.22,3.11,148,Y,
+Paper,9.07,1.69,507,16.52,2.65,352,2.57,2.88,220,Y,
+Petroleum,51.08,18.05,91,64.85,15.61,86,61.25,15.90,80,Y,Outlier retained by CP2015
+Chemicals,4.75,1.77,430,3.13,1.78,341,2.94,2.34,220,Y,
+Plastic,1.66,1.41,376,1.67,2.23,272,0.60,2.11,180,Y,
+Minerals,2.76,1.44,342,2.41,1.60,263,2.99,1.88,186,Y,
+Basic metals,7.99,2.53,388,3.28,2.51,288,-0.05,2.82,235,N,Sign-flipper; CP2015 replace with manuf_mean
+Metal products,4.30,2.15,404,6.99,2.12,314,0.52,3.02,186,Y,
+Machinery n.e.c.,1.52,1.81,397,1.45,2.80,290,-2.82,4.33,186,N,Sign-flipper; CP2015 replace with manuf_mean
+Office,12.79,2.14,306,12.95,4.53,126,11.47,5.14,62,Y,
+Electrical,10.60,1.38,343,12.91,1.64,269,3.37,2.63,177,Y,
+Communication,7.07,1.72,312,3.95,1.77,143,4.82,1.83,93,Y,
+Medical,8.98,1.25,383,8.71,1.56,237,1.97,1.36,94,Y,
+Auto,1.01,0.80,237,1.84,0.92,126,-3.06,0.86,59,N,Sign-flipper; CP2015 replace with manuf_mean
+Other Transport,0.37,1.08,245,0.39,1.08,226,0.53,1.15,167,Y,Low value retained by CP2015
+Other,5.00,0.92,412,3.98,1.08,227,3.06,0.83,135,Y,Catch-all manufacturing
+manufacturing_mean_replacement,,,,10.7115,,,,,,REPLACEMENT,"Mean of 99% sample manufacturing sectors (Food..Other) excluding the three sign-flippers (Basic metals, Machinery n.e.c., Auto). Includes Petroleum (64.85). = (2.62+8.10+11.50+16.52+64.85+3.13+1.67+2.41+6.99+12.95+12.91+3.95+8.71+0.39+3.98) / 15 = 10.7120. The value used in the paper and in this package is 10.7115. Both round to 10.71."

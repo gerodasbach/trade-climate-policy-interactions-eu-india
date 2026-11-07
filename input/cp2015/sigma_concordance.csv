@@ -1,0 +1,23 @@
+sec_id,our_description,source_method,source_detail,theta_for_matlab,sigma_for_manuscript,se_value,notes
+1,"Agriculture, hunting, forestry",direct,Agriculture,9.11,10.11,2.01,
+2,Fishing and aquaculture,direct,Agriculture,9.11,10.11,2.01,ISIC 03 (Rev.4) lumped under Agriculture in CP2015 (ISIC Rev.3)
+3,"Mining and quarrying, energy producing products",direct,Mining,13.53,14.53,3.67,
+4,"Mining and quarrying, non-energy producing products",direct,Mining,13.53,14.53,3.67,
+5,"Food products, beverages and tobacco",direct,Food,2.62,3.62,0.61,
+6,"Textiles, textile products, leather and footwear",direct,Textile,8.10,9.10,1.28,
+7,Wood and products of wood and cork,direct,Wood,11.50,12.50,2.87,
+8,Paper products and printing,direct,Paper,16.52,17.52,2.65,
+9,Coke and refined petroleum products,direct,Petroleum,64.85,65.85,15.61,Outlier retained for strict CP2015 fidelity
+10,Chemical and chemical products,direct,Chemicals,3.13,4.13,1.78,
+11,"Pharmaceuticals, medicinal chemical and botanical products",direct,Chemicals,3.13,4.13,1.78,ISIC 21 (Rev.4) lumped under Chemicals (ISIC 24 Rev.3) in CP2015
+12,Rubber and plastics products,direct,Plastic,1.67,2.67,2.23,
+13,Other non-metallic mineral products,direct,Minerals,2.41,3.41,1.60,
+14,Basic metals,manuf_mean,manufacturing_mean_replacement,10.7115,11.7115,,CP2015 sign-flipper; replaced with manuf-mean per CP2015 p.19
+15,Fabricated metal products,direct,Metal products,6.99,7.99,2.12,
+16,"Computer, electronic and optical equipment",average,"mean(Office, Communication, Medical)",8.5367,9.5367,,"Spans 3 CP2015 sectors (ISIC Rev.3 30, 32, 33). Mean = (12.95 + 3.95 + 8.71) / 3 = 8.5367"
+17,Electrical equipment,direct,Electrical,12.91,13.91,1.64,
+18,"Machinery and equipment, nec",manuf_mean,manufacturing_mean_replacement,10.7115,11.7115,,CP2015 sign-flipper; replaced with manuf-mean per CP2015 p.19
+19,"Motor vehicles, trailers and semi-trailers",manuf_mean,manufacturing_mean_replacement,10.7115,11.7115,,CP2015 sign-flipper (Auto); replaced with manuf-mean per CP2015 p.19
+20,Other transport equipment,direct,Other Transport,0.39,1.39,1.08,Low value retained for strict CP2015 fidelity
+21,"Manufacturing nec; repair and installation of machinery and equipment",direct,Other,3.98,4.98,1.08,
+22,Services + electricity bundle (non-tradable),lw2017_calibration,LW2017 default,4.00,5.00,,"Bundle of services + electricity. CP2015 do not estimate non-tradable theta. LW2017 calibrate sigma=5 (theta=4)"

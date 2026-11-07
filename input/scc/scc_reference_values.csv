@@ -1,0 +1,7 @@
+scc_label,omega_usd_per_tco2,citation
+"Nordhaus DICE-2016",31,"Nordhaus (2017). 'Revisiting the social cost of carbon.' PNAS 114(7):1518-1523."
+"French Contribution Climat-Energie",48,"Douenne (2020). 'The Vertical and Horizontal Distributive Effects of Energy Taxes: A Case Study of a French Policy.' The Energy Journal 41(3):231-254. French carbon tax frozen at EUR 44.6/tCO2 since 2018, converted at about 1.08 USD per EUR."
+"EU ETS / CBAM certificate price (Art. 21)",80,"Regulation (EU) 2023/956 of the European Parliament and of the Council, Article 21: CBAM certificate prices are set weekly at the auction-cleared average of EU ETS allowances for that week. Recent 2024-2025 EU ETS range approximately EUR 70-80/tCO2 approximately USD 75-85."
+"EU ETS 2023 peak",100,"EU ETS allowance price at its peak, approximately EUR 100/tCO2 in early 2023, per the World Bank Carbon Pricing Dashboard. The paper's main value."
+"EPA SC-GHG central",190,"U.S. Environmental Protection Agency (2023). 'EPA report on the social cost of greenhouse gases: Estimates incorporating recent scientific advances.' EPA-HQ-OAR-2021-0317."
+"Quinet 2019 shadow price (2030)",270,"Quinet (2019). 'The Value for Climate Action: A Shadow Price of Carbon for Evaluation of Investments and Public Policies.' France Strategie. EUR 250/tCO2 by 2030, converted at about 1.08 USD per EUR."

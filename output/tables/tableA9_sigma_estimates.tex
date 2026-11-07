@@ -1,0 +1,35 @@
+\begin{table}[ht!]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{rlrr}
+\toprule
+\textbf{Sector} & \textbf{Industry Description} & \textbf{$\hat\sigma_l$} & \textbf{SE} \\
+\midrule
+1 & Agriculture, hunting, forestry & 10.11 & 2.01 \\
+2 & Fishing and aquaculture & 10.11 & 2.01 \\
+3 & Mining and quarrying, energy producing products & 14.53 & 3.67 \\
+4 & Mining and quarrying, non-energy producing products & 14.53 & 3.67 \\
+5 & Food products, beverages and tobacco & 3.62 & 0.61 \\
+6 & Textiles, textile products, leather and footwear & 9.10 & 1.28 \\
+7 & Wood and products of wood and cork & 12.50 & 2.87 \\
+8 & Paper products and printing & 17.52 & 2.65 \\
+9 & Coke and refined petroleum products & 65.85 & 15.61 \\
+10 & Chemical and chemical products & 4.13 & 1.78 \\
+11 & Pharmaceuticals, medicinal chemical and botanical products & 4.13 & 1.78 \\
+12 & Rubber and plastics products & 2.67 & 2.23 \\
+13 & Other non-metallic mineral products & 3.41 & 1.60 \\
+14 & Basic metals & 11.71$^{\dagger}$ & --- \\
+15 & Fabricated metal products & 7.99 & 2.12 \\
+16 & Computer, electronic and optical equipment & 9.54$^{\dagger}$ & --- \\
+17 & Electrical equipment & 13.91 & 1.64 \\
+18 & Machinery and equipment, nec & 11.71$^{\dagger}$ & --- \\
+19 & Motor vehicles, trailers and semi-trailers & 11.71$^{\dagger}$ & --- \\
+20 & Other transport equipment & 1.39 & 1.08 \\
+21 & Manufacturing nec; repair and installation of machinery and equipment & 4.98 & 1.08 \\
+22 & Services + electricity bundle (non-tradable) & 5.00$^{\dagger}$ & --- \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Elasticities of substitution by industry. $\hat\sigma_l$ is the estimated elasticity of substitution for industry $l$; the trade elasticity is $\hat\sigma_l - 1$. Values: Table~1 of \citet{caliendo2015estimates}, 99\% sample, mapped to the 22 industries (\ref{sec:appendix1:elasticities}). SE is the published standard error; --- means none for a value set by rule. $^{\dagger}$ marks the industries set by rule (sectors 14, 18, 19: mean of the manufacturing estimates; sector 16: mean of Office, Communication and Medical; sector 22: Larch and Wanner (2017) calibration). Source: \citet{caliendo2015estimates}, Table~1.}
+\label{tab:sigma_estimates}
+\end{table}

@@ -1,0 +1,29 @@
+iso3,economy,national_instrument,price_usd_ets,price_usd_cbam_definition,local_price,source,note
+ARG,Argentina,carbon tax,0,3.22,,World Bank Carbon Pricing Dashboard (compliance/price) 2023 column,national carbon tax; no ETS
+AUS,Australia,none,0,0,,World Bank Carbon Pricing Dashboard (compliance/instrument-detail),Safeguard Mechanism reform in force 1 July 2023
+BRA,Brazil,none,0,0,,World Bank Carbon Pricing Dashboard (compliance/instrument-detail),ETS under consideration
+CAN,Canada,federal fuel charge and OBPS,0,48.03,CAD 65,World Bank Carbon Pricing Dashboard (compliance/price) 2023 column,federal benchmark price; OBPS is output based and not exchange traded
+CHE,Switzerland,Swiss ETS,93.81,93.81,CHF 86.26,World Bank Carbon Pricing Dashboard (compliance/price) 2023 column; ICAP allowance price explorer,auction of 22 March 2023; the CO2 levy (130.81) applies outside the ETS
+CHN,China,national ETS,8.15,8.15,CNY 56.00,World Bank Carbon Pricing Dashboard (compliance/price) 2023 column; ICAP allowance price explorer,SEEE close 31 March 2023; pilots 4.60 to 12.96
+COL,Colombia,carbon tax,0,5.04,COP 20500,World Bank Carbon Pricing Dashboard (compliance/price) 2023 column,national carbon tax; no ETS
+CRI,Costa Rica,none,0,0,,World Bank Carbon Pricing Dashboard (compliance/instrument-detail),
+EUN,European Union (27 member states plus the United Kingdom),EU ETS,96.30,96.30,EUR 88.55,World Bank Carbon Pricing Dashboard (compliance/price) 2023 column,EEX spot 31 March 2023 at 1.0875 USD per EUR; the UK ETS (88.13) sits inside the aggregate and is not averaged in
+IDN,Indonesia,national ETS (launched 22 February 2023),0,0,,World Bank Carbon Pricing Dashboard (compliance/price) 2023 column,no price on 1 April 2023
+IND,India,none,0,0,,World Bank Carbon Pricing Dashboard (compliance/instrument-detail),CCTS under consideration
+JPN,Japan,carbon tax,0,2.01,JPY 289,World Bank Carbon Pricing Dashboard (compliance/price) 2023 column,Tax for Climate Change Mitigation; Tokyo and Saitama schemes are subnational
+KAZ,Kazakhstan,national ETS,1.12,1.12,KZT 500 (implied),World Bank Carbon Pricing Dashboard (compliance/price) 2023 column,
+KOR,Korea,national ETS,11.24,11.24,KRW 14650,World Bank Carbon Pricing Dashboard (compliance/price) 2023 column; ICAP allowance price explorer,KRX close 31 March 2023
+MAR,Morocco,none,0,0,,World Bank Carbon Pricing Dashboard (compliance/instrument-detail),carbon tax under consideration
+MEX,Mexico,carbon tax,0,3.79,,World Bank Carbon Pricing Dashboard (compliance/price) 2023 column,pilot ETS with full free allocation and no price
+NOR,Norway,EU ETS,96.30,96.30,EUR 88.55,World Bank Carbon Pricing Dashboard (compliance/price) 2023 column,linked to the EU ETS; national carbon tax 94.49 applies outside it
+NZL,New Zealand,national ETS,34.20,34.20,NZD 54.50,World Bank Carbon Pricing Dashboard (compliance/price) 2023 column; ICAP allowance price explorer,spot 31 March 2023
+PER,Peru,none,0,0,,World Bank Carbon Pricing Dashboard (compliance/instrument-detail),
+ROW,Rest of the world,none,0,0,,World Bank Carbon Pricing Dashboard (compliance/instrument-detail),Chile (5.00) and Singapore (3.77) carbon taxes are the only instruments in the aggregate
+RUS,Russia,none,0,0,,World Bank Carbon Pricing Dashboard (compliance/instrument-detail),Sakhalin pilot not started
+SAU,Saudi Arabia,none,0,0,,World Bank Carbon Pricing Dashboard (compliance/instrument-detail),
+THA,Thailand,none,0,0,,World Bank Carbon Pricing Dashboard (compliance/instrument-detail),voluntary pilot only
+TUR,Turkiye,none,0,0,,World Bank Carbon Pricing Dashboard (compliance/instrument-detail),ETS under development
+TWN,Chinese Taipei,none,0,0,,World Bank Carbon Pricing Dashboard (compliance/instrument-detail),carbon fee rate not set in 2023
+USA,United States,none at national level,0,0,,World Bank Carbon Pricing Dashboard (compliance/instrument-detail),California (29.84) RGGI (15.39) Washington (22.20) are subnational
+VNM,Viet Nam,none,0,0,,World Bank Carbon Pricing Dashboard (compliance/instrument-detail),pilot ETS planned
+ZAF,South Africa,carbon tax,0,8.93,,World Bank Carbon Pricing Dashboard (compliance/price) 2023 column,national carbon tax; no ETS

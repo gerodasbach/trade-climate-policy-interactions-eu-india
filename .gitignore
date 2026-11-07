@@ -1,0 +1,19 @@
+# R and RStudio
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+
+# MATLAB workspaces, recreated by every run
+*.mat
+*.asv
+
+# Two data files above GitHub's file limit of 100 MB.
+# Both are in the Zenodo record; see README.md.
+input/baci/BACI_HS12_Y2014_V202401b.csv
+input/trains/wits_query/DataJobID-3180264_3180264_2014.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,17 @@
+# Text files are stored with LF line endings
+* text=auto eol=lf
+
+# Data, figures and documents are never altered
+*.xlsx  binary
+*.rds   binary
+*.RDS   binary
+*.mat   binary
+*.png   binary
+*.pdf   binary
+
+# Outputs and the files passed between R and MATLAB keep the exact form
+# in which the code wrote them
+output/**               -text
+intermediate/**         -text
+input/matlab_inputs/*   -text
+matlab/*.csv            -text
