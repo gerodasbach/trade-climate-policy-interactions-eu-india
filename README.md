@@ -4,7 +4,7 @@ Gero Dasbach, University of Lille, CNRS, IESEG School of Management, UMR 9221 - 
 
 Contact: gero.dasbach@univ-lille.fr
 
-International Economics, manuscript INTECO 100765.
+Dasbach, G., 2026. Trade and Climate Policy Interactions: The Case of an EU-India FTA and a Carbon Border Adjustment Mechanism. International Economics. https://doi.org/10.1016/j.inteco.2026.100765
 
 Version 2.0.0, archived on Zenodo at https://doi.org/10.5281/zenodo.23927410.
 
