@@ -50,11 +50,12 @@ and data.
 
 Dasbach, G., 2026. Trade and Climate Policy Interactions: The Case of an
 EU-India FTA and a Carbon Border Adjustment Mechanism. International
-Economics, forthcoming.
+Economics, https://doi.org/10.1016/j.inteco.2026.100765.
 
 Dasbach, G., 2026. Replication package for: Trade and Climate Policy
 Interactions: The Case of an EU-India FTA and a Carbon Border Adjustment
-Mechanism. Version 2.0.0. Zenodo. https://doi.org/10.5281/zenodo.23927410
+Mechanism, https://doi.org/10.1016/j.inteco.2026.100765. 
+Version 2.0.0. Zenodo. https://doi.org/10.5281/zenodo.23927410
 
 ## Data Availability
 
